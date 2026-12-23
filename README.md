@@ -84,7 +84,7 @@ Based on the findings, three recommendations were developed:
 
 ## Project Files
 
-- `Tokopedialistings.ipynb` — Notebook containing the data cleaning process and exploratory analysis.
+- `TokopediaListings.ipynb` — Notebook containing the data cleaning process and exploratory analysis.
 - `Tokopedia_eda_report.pdf` — Project report.
 
 ## Notes
